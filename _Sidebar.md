@@ -1,7 +1,9 @@
 **Exercises**
 - [[Getting Start]]
-- [[Adding camera plugin]]
-- [[Adding code push plugin]]
+- [[Pull-To-Refresh Exercise]]
+- [[UI-Rout Exercise]]
+- [[Camera Plugin Exercise]]
+- [[Code Push Exercise]]
 
 **Contributing**
 - How to contribute
