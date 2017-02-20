@@ -1,7 +1,7 @@
 **Exercises**
 - [[Getting Start]]
 - [[Pull-To-Refresh Exercise]]
-- [[UI-Rout Exercise]]
+- [[UI-Route Exercise]]
 - [[Camera Plugin Exercise]]
 - [[Code Push Exercise]]
 
