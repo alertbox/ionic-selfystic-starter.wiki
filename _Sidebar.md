@@ -1,5 +1,5 @@
 **Exercises**
-- [[How to start]]
+- [[Getting Start]]
 - [[Adding camera plugin]]
 - [[Adding code push plugin]]
 
