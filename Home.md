@@ -3,4 +3,4 @@ Welcome to the ionic-selfystic-starter wiki! These pages are primarily intended 
 
 Please refer the sidebar - on the right - for detail on documentation and contributing to project.
 
-If you are looking for more information on using ionic-selfystic-starter please contact [ionic-selfystic complete app](https://www.github.io/alertbox/ionic-selfystic) Team and watch us on Github!
+If you are looking for more information on using ionic-selfystic-starter please contact [ionic-selfystic complete app](https://github.com/alertbox/ionic-selfystic) Team and watch us on Github!
